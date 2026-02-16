@@ -302,7 +302,7 @@ const struct usb_device_qualifier_descriptor usbDeviceQulifier =
 
 static char usb_serial_number[25] = { '9', '1', '1', '\0' };
 
-static const char *usb_strings[] =
+static const char * const usb_strings[] =
 {
 	"budgetcan",
 	"budgetcan gs_usb",
@@ -675,7 +675,7 @@ static void usb_gs_disable(void)
 	gs_is_configured = false;
 }
 
-struct usb_cb_t gs_cb =
+usb_cb_t gs_cb =
 {
 	.desc = &desc,
 	.strings = usb_strings,

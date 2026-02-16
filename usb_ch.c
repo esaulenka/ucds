@@ -257,7 +257,7 @@ static void usb_ch_process(usbd_device * usbd_dev)
 	}
 }
 
-struct usb_cb_t ch_cb =
+usb_cb_t ch_cb =
 {
 	.desc = &desc_ch,
 	.strings = usb_strings_ch,

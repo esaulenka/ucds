@@ -227,7 +227,7 @@ static const struct usb_device_descriptor desc =
 
 static char usb_serial_number[25] = { '9', '1', '1', '\0' };
 
-static const char * usb_strings[] =
+static const char * const usb_strings[] =
 {
 	"Drew Technologies Inc.",
 	"Drew Technologies Inc.",
@@ -269,7 +269,7 @@ static const struct usb_config_descriptor config =
 	.interface = ifaces,
 };
 
-struct usb_cb_t jlrm_cb =
+usb_cb_t jlrm_cb =
 {
 	.desc = &desc,
 	.strings = usb_strings,

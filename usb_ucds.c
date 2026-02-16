@@ -102,7 +102,7 @@ static const struct usb_config_descriptor config =
 	.interface = ifaces,
 };
 
-static const char *usb_strings[] =
+static const char * const usb_strings[] =
 {
 	"Dimon Microelectronics",
 	"UCDS System",
@@ -320,7 +320,7 @@ static void usb_ucds_disable(void)
 	ucds_is_configured = false;
 }
 
-struct usb_cb_t ucds_cb =
+usb_cb_t ucds_cb =
 {
 	.desc = &desc,
 	.strings = usb_strings,

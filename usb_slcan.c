@@ -409,7 +409,7 @@ static const struct usb_device_descriptor desc =
 
 static char usb_serial_number[25] = { '9', '1', '1', '\0' };
 
-static const char * usb_strings[] =
+static const char * const usb_strings[] =
 {
 	"STMicroelectronics",
 	"2xVCP-CAN",
@@ -463,7 +463,7 @@ static void usb_cdcacm_disable(void)
 	cdcacm1.configured = false;
 }
 
-struct usb_cb_t slcan_cb =
+usb_cb_t slcan_cb =
 {
 	.desc = &desc,
 	.strings = usb_strings,

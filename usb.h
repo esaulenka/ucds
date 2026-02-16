@@ -12,7 +12,7 @@ extern "C"
 #define USB_CB_SIZE 512
 
 //struct usbd_device;
-typedef struct usb_cb_t
+typedef const struct
 { 
 	const struct usb_device_descriptor * desc;
 	const char * const * strings;

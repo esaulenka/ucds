@@ -102,7 +102,7 @@ static const struct usb_config_descriptor config = {
 
 static char usb_serial_number[25] = { '9', '1', '1', '\0' };
 
-static const char * usb_strings[] =
+static const char * const usb_strings[] =
 {
 	"STMicroelectronics",
 	"STM32  BOOTLOADER",
@@ -322,7 +322,7 @@ static void usb_cdcacm_disable(void)
 	dfu_is_configured = false;
 }
 
-struct usb_cb_t dfu_cb =
+usb_cb_t dfu_cb =
 {
 	.desc = &desc,
 	.strings = usb_strings,
